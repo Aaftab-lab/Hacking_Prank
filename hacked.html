@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Security Warning</title>
+  <style>
+    body {
+      background-color: black;
+      color: red;
+      font-family: monospace;
+      text-align: center;
+      margin-top: 20%;
+    }
+    #message {
+      font-size: 24px;
+    }
+    #popup {
+      display: none;
+      margin-top: 20px;
+      font-size: 20px;
+      color: yellow;
+    }
+  </style>
+</head>
+<body>
+  <div id="message">⚠️ Your device is hacked! ⚠️</div>
+  <div id="popup">📡 Sending data to hacker's machine...</div>
+
+  <script>
+    setTimeout(function () {
+      document.getElementById('popup').style.display = 'block';
+    }, 60000);
+  </script>
+</body>
+</html>
